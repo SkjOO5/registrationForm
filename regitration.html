@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Registration</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            width: 500px;
+            margin: 30px auto;
+            line-height: 1.5;
+        }
+        h2 {
+            text-align: center;
+            color: #2c3e50;
+            margin-bottom: 20px;
+        }
+        .form-box {
+            border: 1px solid #ddd;
+            padding: 25px;
+            background-color: white;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        label {
+            display: block;
+            margin-top: 15px;
+            color: #333;
+            font-weight: bold;
+        }
+        input, select, textarea {
+            width: 100%;
+            padding: 8px;
+            margin-top: 5px;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            box-sizing: border-box;
+        }
+        button {
+            background-color: #3498db;
+            color: white;
+            padding: 10px;
+            border: none;
+            width: 100%;
+            margin-top: 20px;
+            border-radius: 4px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+        button:hover {
+            background-color: #2980b9;
+        }
+        .skills {
+            margin-top: 10px;
+            padding: 10px;
+            background-color: #f8f9fa;
+            border-radius: 4px;
+        }
+        .skills label {
+            font-weight: normal;
+            margin-top: 5px;
+        }
+        input[type="checkbox"] {
+            width: auto;
+            margin-right: 8px;
+        }
+    </style>
+</head>
+<body>
+    <h2>Student Registration Form</h2>
+    
+    <div class="form-box">
+        <form>
+            <label>Full Name:</label>
+            <input type="text" required placeholder="Enter your full name">
+            
+            <label>Age:</label>
+            <input type="number" >
+            
+            <label>Branch:</label>
+            <select required>
+                <option value="">-- Select Branch --</option>
+                <option>Computer Science</option>
+                <option>Electrical</option>
+                <option>Mechanical</option>
+                <option>Civil</option>
+                <option>Electronics</option>
+            </select>
+            
+            <label>Course Year:</label>
+            <select required>
+                <option value="">-- Select Year --</option>
+                <option>First Year</option>
+                <option>Second Year</option>
+                <option>Third Year</option>
+                <option>Fourth Year</option>
+            </select>
+            
+            <label>Specialization (if any):</label>
+            <input type="text" placeholder="Optional">
+            
+            <div class="skills">
+                <label style="font-weight:bold">Skills:</label><br>
+                <label><input type="checkbox"> Programming</label>
+                <label><input type="checkbox"> Web Development</label>
+                <label><input type="checkbox"> Data Science</label>
+                <label><input type="checkbox"> Networking</label>
+                <label><input type="checkbox"> AI/ML</label>
+                <label><input type="checkbox"> Other</label>
+            </div>
+            
+            <label>Other Skills:</label>
+            <textarea rows="3" placeholder="List any other skills you have"></textarea>
+            
+            <button type="submit">Register Now</button>
+        </form>
+    </div>
+</body>
+</html>
